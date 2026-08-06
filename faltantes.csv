@@ -1,0 +1,88 @@
+﻿numero_colecao,numero_dex,nome,familia,categoria,regiao,status,quantidade,sprite
+003,001,Venusaur,Bulbasaur,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/3.png
+006,004,Charizard,Charmander,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/6.png
+007,007,Squirtle,Squirtle,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/7.png
+008,007,Wartortle,Squirtle,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/8.png
+016,016,Pidgey,Pidgey,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/16.png
+017,016,Pidgeotto,Pidgey,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/17.png
+018,016,Pidgeot,Pidgey,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/18.png
+028,025,Pikachu,Pikachu,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png
+033,027,Sandslash,Sandshrew,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/28.png
+034,027,Sandslash de Alola,Sandshrew,Regional,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/28.png
+036,029,Nidorina,Nidoran♀,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/30.png
+037,029,Nidoqueen,Nidoran♀,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/31.png
+041,035,Cleffa,Clefairy,Bebê,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/173.png
+048,039,Igglybuff,Jigglypuff,Bebê,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/174.png
+050,039,Wigglytuff,Jigglypuff,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/40.png
+057,043,Vileplume,Oddish,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/45.png
+058,043,Bellossom,Oddish,Evolução,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/182.png
+061,048,Venonat,Venonat,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/48.png
+062,048,Venomoth,Venonat,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/49.png
+068,050,Wugtrio,Diglett,Convergente,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/50.png
+074,052,Perrserker,Meowth,Evolução Galar,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/863.png
+082,058,Arcanine,Growlithe,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/59.png
+087,060,Politoed,Poliwag,Evolução,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/186.png
+093,066,Machamp,Machop,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/68.png
+100,072,Toedscruel,Tentacool,Convergente,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/72.png
+104,074,Graveler de Alola,Geodude,Regional,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/75.png
+105,074,Golem,Geodude,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/76.png
+108,077,Ponyta de Galar,Ponyta,Regional,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/77.png
+110,077,Rapidash de Galar,Ponyta,Regional,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/78.png
+112,079,Slowpoke de Galar,Slowpoke,Regional,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/79.png
+114,079,Slowbro de Galar,Slowpoke,Regional,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/80.png
+115,079,Slowking,Slowpoke,Evolução,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/199.png
+116,079,Slowking de Galar,Slowpoke,Regional,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/199.png
+120,081,Sandy Shocks,Magnemite,Paradoxo,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/81.png
+121,083,Farfetch'd,Farfetch'd,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/83.png
+122,083,Farfetch'd de Galar,Farfetch'd,Regional,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/83.png
+123,083,Sirfetch'd,Farfetch'd,Evolução Galar,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/865.png
+124,084,Doduo,Doduo,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/84.png
+125,084,Dodrio,Doduo,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/85.png
+142,098,Kingler,Krabby,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/99.png
+144,100,Voltorb de Hisui,Voltorb,Regional,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/100.png
+145,100,Electrode,Voltorb,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/101.png
+146,100,Electrode de Hisui,Voltorb,Regional,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/101.png
+149,102,Exeggutor de Alola,Exeggcute,Regional,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/103.png
+152,104,Marowak de Alola,Cubone,Regional,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/105.png
+154,106,Hitmonlee,Hitmons,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/106.png
+155,106,Hitmonchan,Hitmons,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/107.png
+158,108,Lickilicky,Lickitung,Evolução,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/463.png
+161,109,Weezing de Galar,Koffing,Regional,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/110.png
+165,113,Happiny,Chansey,Bebê,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/440.png
+167,113,Blissey,Chansey,Evolução,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/242.png
+171,116,Horsea,Horsea,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/116.png
+172,116,Seadra,Horsea,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/117.png
+173,116,Kingdra,Horsea,Evolução,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/230.png
+178,122,Mime Jr.,Mr. Mime,Bebê,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/439.png
+180,122,Mr. Mime de Galar,Mr. Mime,Regional,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/122.png
+181,122,Mr. Rime,Mr. Mime,Evolução Galar,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/866.png
+183,123,Scizor,Scyther,Evolução,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/212.png
+184,123,Kleavor,Scyther,Evolução Hisui,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/900.png
+185,124,Smoochum,Jynx,Bebê,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/238.png
+187,125,Elekid,Electabuzz,Bebê,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/239.png
+190,126,Magby,Magmar,Bebê,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/240.png
+195,128,Tauros de Paldea - Combat,Tauros,Regional,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/128.png
+196,128,Tauros de Paldea - Blaze,Tauros,Regional,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/128.png
+197,128,Tauros de Paldea - Aqua,Tauros,Regional,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/128.png
+199,129,Gyarados,Magikarp,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/130.png
+201,132,Ditto,Ditto,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/132.png
+203,133,Vaporeon,Eevee,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/134.png
+204,133,Jolteon,Eevee,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/135.png
+208,133,Leafeon,Eevee,Evolução,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/470.png
+209,133,Glaceon,Eevee,Evolução,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/471.png
+210,133,Sylveon,Eevee,Evolução,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/700.png
+212,137,Porygon2,Porygon,Evolução,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/233.png
+213,137,Porygon-Z,Porygon,Evolução,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/474.png
+214,138,Omanyte,Omanyte,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/138.png
+215,138,Omastar,Omanyte,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/139.png
+216,140,Kabuto,Kabuto,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/140.png
+217,140,Kabutops,Kabuto,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/141.png
+219,143,Munchlax,Snorlax,Bebê,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/446.png
+221,144,Articuno,Articuno,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/144.png
+222,144,Articuno de Galar,Articuno,Regional,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/144.png
+223,145,Zapdos,Zapdos,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/145.png
+224,145,Zapdos de Galar,Zapdos,Regional,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/145.png
+226,146,Moltres de Galar,Moltres,Regional,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/146.png
+229,147,Dragonite,Dratini,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/149.png
+230,150,Mewtwo,Mewtwo,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/150.png
+231,151,Mew,Mew,Original,Kanto,FALTA,0,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/151.png
